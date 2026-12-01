@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 import { about } from '@/data/portfolio';
-import AboutOrbit from '@/components/AboutOrbit';
 import Reveal from '@/components/Reveal';
 import SectionHeading from '@/components/SectionHeading';
 import { lineGrow, viewportOnce } from '@/lib/motion';
@@ -41,9 +40,7 @@ export default function About() {
         </div>
 
         <div className="lg:col-span-5 lg:col-start-8">
-          <Reveal>
-            <AboutOrbit />
-          </Reveal>
+
 
           <Reveal delay={0.2}>
             <div className="mt-10">
