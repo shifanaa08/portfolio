@@ -105,17 +105,6 @@ export default function Hero() {
           <HeroStage />
         </motion.div>
       </motion.div>
-
-      <a
-        href="#about"
-        aria-label="Scroll to About section"
-        className="group absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 font-mono text-[0.65rem] uppercase tracking-[0.3em] text-ink-muted transition hover:text-ink md:flex"
-      >
-        Scroll
-        <span className="relative flex h-14 w-px justify-center overflow-hidden bg-white/15">
-          <span className="absolute left-0 top-0 h-5 w-px bg-gradient-to-b from-transparent via-aurora-cyan to-aurora-mint animate-scroll-light" />
-        </span>
-      </a>
     </section>
   );
 }
