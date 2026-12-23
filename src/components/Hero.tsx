@@ -26,14 +26,7 @@ export default function Hero() {
         {personal.title}
       </p>
 
-      <p
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-4 left-0 select-none font-display text-[clamp(4.5rem,15vw,12.5rem)] font-extrabold leading-none tracking-[-0.04em] text-transparent [-webkit-text-stroke:1px_rgba(196,181,253,0.2)]"
-      >
-        {personal.brand}
-      </p>
-
-      <motion.div
+       <motion.div
         className="container-shell relative grid items-center gap-16 lg:grid-cols-12 lg:gap-10"
         variants={staggerParent(0.14, 0.1)}
         initial="hidden"
